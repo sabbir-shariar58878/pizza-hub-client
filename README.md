@@ -5,10 +5,7 @@ PizzaHub is a full-stack pizza ordering and delivery platform with two independe
 - **`pizza-hub-client/`** (this repo) — Next.js App Router frontend with a warm red/orange/cream theme, dark/light mode, Framer Motion animations, Recharts dashboards, and Sonner toasts.
 - **`pizza-server/`** — Express + official MongoDB driver API (no Mongoose), JWT auth, Stripe vendor subscriptions, and Vercel serverless support.
 
-## Live Links
 
-- **Client (Live Site):** [https://pizza-hub-client-topaz.vercel.app](https://pizza-hub-client-topaz.vercel.app)
-- **Server (Live API):** [https://pizza-server-five.vercel.app](https://pizza-server-five.vercel.app)
 
 ## Features
 
